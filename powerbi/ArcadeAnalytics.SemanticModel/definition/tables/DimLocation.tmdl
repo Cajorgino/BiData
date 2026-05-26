@@ -1,0 +1,24 @@
+table DimLocation
+	lineageTag: dim-location
+
+	column LocationKey
+		dataType: int64
+		isHidden
+		lineageTag: 8e2baaf1-55b6-44f2-9d48-7d1ffef7f5a7
+
+	column LocationId
+		dataType: int64
+		lineageTag: a2e82f45-02b3-4b6d-a415-d5b8a72695ae
+
+	column LocationName
+		dataType: string
+		lineageTag: 21eb2c72-bfa7-44ef-a5e4-c84326b31832
+
+	partition DimLocation = m
+		mode: import
+		source =
+				let
+				    Source = Parquet.Document(File.Contents(PbiDataPath & "\DimLocation.parquet"))
+				in
+				    Source
+

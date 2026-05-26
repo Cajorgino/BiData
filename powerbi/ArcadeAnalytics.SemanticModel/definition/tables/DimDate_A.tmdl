@@ -1,0 +1,37 @@
+table DimDate_A
+	lineageTag: dim-date-a
+
+	column DateKey
+		dataType: int64
+		isHidden
+		lineageTag: 6fb25148-7524-43f3-a2bd-94785ff3ce44
+
+	column CalendarDate
+		dataType: dateTime
+		formatString: Short Date
+		lineageTag: da9c164f-9914-4110-bd98-3b3c5f666439
+
+	column WeekStartDate
+		dataType: dateTime
+		lineageTag: 45d49708-9039-4e22-8fbe-1b69409f63e0
+
+	column MonthStartDate
+		dataType: dateTime
+		lineageTag: ea4ae7e9-387a-4408-96a3-cf67f1191215
+
+	column Year
+		dataType: int64
+		lineageTag: 388f5e43-7db7-4d12-b5cb-fef57310c53f
+
+	column Month
+		dataType: int64
+		lineageTag: 9deaba77-0906-4091-a274-16d2c155e2ea
+
+	partition DimDate_A = m
+		mode: import
+		source =
+				let
+				    Source = Parquet.Document(File.Contents(PbiDataPath & "\DimDate_A.parquet"))
+				in
+				    Source
+

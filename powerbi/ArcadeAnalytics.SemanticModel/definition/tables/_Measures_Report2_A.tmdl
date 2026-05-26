@@ -1,0 +1,115 @@
+table _Measures_Report2_A
+	lineageTag: measures-r2a
+
+	measure 'A - Total Non-Upsell Spend' = SUM ( FactUpsellDaily_A[NonUpsellSpend] )
+		formatString: $#,0.00
+		lineageTag: f8024e08-e347-4108-b104-ca640341b34c
+
+	measure 'A - Total Upsell Spend' = SUM ( FactUpsellDaily_A[UpsellSpend] )
+		formatString: $#,0.00
+		lineageTag: 18d5c80d-5858-47e8-911b-f09e8369972e
+
+	measure 'A - Total Uplift' = SUM ( FactUpsellDaily_A[TotalUplift] )
+		formatString: $#,0.00
+		lineageTag: fbafda0c-e50c-49a6-839a-b7c816d5ca02
+
+	measure 'A - Conversion Rate' =
+			DIVIDE (
+			    SUM ( FactUpsellDaily_A[UpsellChosenSaleCount] ),
+			    SUM ( FactUpsellDaily_A[EligibleSaleCount] )
+			)
+			formatString: 0.00%
+		lineageTag: 4eaa5c3a-e356-4911-bcee-1172054dd949
+
+	measure 'A - Teller Conversion Rate' =
+			DIVIDE (
+			    SUM ( FactUpsellDaily_A[UpsellTellerSaleCount] ),
+			    SUM ( FactUpsellDaily_A[EligibleTellerSaleCount] )
+			)
+			formatString: 0.00%
+		lineageTag: 0c8d4962-84a1-4937-8938-f7291d704695
+
+	measure 'A - Kiosk Conversion Rate' =
+			DIVIDE (
+			    SUM ( FactUpsellDaily_A[UpsellKioskSaleCount] ),
+			    SUM ( FactUpsellDaily_A[EligibleKioskSaleCount] )
+			)
+			formatString: 0.00%
+		lineageTag: 9199f96b-4433-4c56-84fe-6c634ef4a935
+
+	measure 'A - Teller Avg Uplift per Customer' =
+			DIVIDE (
+			    SUM ( FactUpsellDaily_A[TellerUplift] ),
+			    SUM ( FactUpsellDaily_A[TellerUpsellCustomerCount] )
+			)
+			formatString: $#,0.00
+		lineageTag: c16cf341-acf1-41c4-8cf0-fa218aa14f8f
+
+	measure 'A - Kiosk Avg Uplift per Customer' =
+			DIVIDE (
+			    SUM ( FactUpsellDaily_A[KioskUplift] ),
+			    SUM ( FactUpsellDaily_A[KioskUpsellCustomerCount] )
+			)
+			formatString: $#,0.00
+		lineageTag: f02b0673-128f-4be7-8434-b0e0b39ab934
+
+	measure 'A - Upsell Customers %' =
+			DIVIDE (
+			    SUM ( FactUpsellDaily_A[CustomersUpsell] ),
+			    SUM ( FactUpsellDaily_A[CustomersWithSale] )
+			)
+			formatString: 0.00%
+		lineageTag: 5d9d5614-47c1-45c8-b48e-06e2e4e488f6
+
+	measure 'A - Avg Spend Non-Upsell Customer' =
+			DIVIDE (
+			    SUM ( FactUpsellDaily_A[NonUpsellCustomerSpend] ),
+			    SUM ( FactUpsellDaily_A[CustomersNonUpsellOnly] )
+			)
+			formatString: $#,0.00
+		lineageTag: cd46669f-84c3-4289-81e8-a3a65792a53e
+
+	measure 'A - Avg Spend Upsell Customer' =
+			DIVIDE (
+			    SUM ( FactUpsellDaily_A[UpsellCustomerSpend] ),
+			    SUM ( FactUpsellDaily_A[CustomersUpsell] )
+			)
+			formatString: $#,0.00
+		lineageTag: ca62f521-998f-4c0d-8d6e-ca1814fc1925
+
+	measure 'A - Avg Initial Non-Upsell' =
+			DIVIDE (
+			    SUM ( FactUpsellDaily_A[NonUpsellInitialSpend] ),
+			    SUM ( FactUpsellDaily_A[CustomersNonUpsellOnly] )
+			)
+			formatString: $#,0.00
+		lineageTag: f8ae0517-d881-4419-a84c-d1cd259aacda
+
+	measure 'A - Avg Initial Upsell' =
+			DIVIDE (
+			    SUM ( FactUpsellDaily_A[UpsellInitialSpend] ),
+			    SUM ( FactUpsellDaily_A[CustomersUpsell] )
+			)
+			formatString: $#,0.00
+		lineageTag: 7312259f-0d45-456d-8b52-dbfc544084fd
+
+	measure 'A - Avg Recharge Non-Upsell' =
+			DIVIDE (
+			    SUM ( FactUpsellDaily_A[NonUpsellRechargeSpend] ),
+			    SUM ( FactUpsellDaily_A[CustomersNonUpsellOnly] )
+			)
+			formatString: $#,0.00
+		lineageTag: 06eb3050-e071-4b38-ae5c-80c8c5fab9f7
+
+	measure 'A - Avg Recharge Upsell' =
+			DIVIDE (
+			    SUM ( FactUpsellDaily_A[UpsellRechargeSpend] ),
+			    SUM ( FactUpsellDaily_A[CustomersUpsell] )
+			)
+			formatString: $#,0.00
+		lineageTag: b8335930-f8f7-45d0-8928-64043953194d
+
+	partition _Measures_Report2_A = m
+		mode: import
+		source = let Source = #table(type table [x = number], {}) in Source
+

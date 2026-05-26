@@ -1,0 +1,70 @@
+table FactLocationPeriodKpi
+	lineageTag: fact-location-period-kpi
+
+	column LocationKey
+		dataType: int64
+		isHidden
+		lineageTag: col-flk-loc
+
+	column PeriodGrain
+		dataType: string
+		lineageTag: col-flk-grain
+
+	column PeriodStartDate
+		dataType: dateTime
+		formatString: Short Date
+		lineageTag: col-flk-period
+
+	column UniqueCustomers
+		dataType: int64
+		formatString: #,0
+		lineageTag: col-flk-uc
+
+	column TotalPlays
+		dataType: int64
+		formatString: #,0
+		lineageTag: col-flk-plays
+
+	column TotalSpend
+		dataType: double
+		formatString: $#,0.00
+		lineageTag: col-flk-spend
+
+	column TotalInitialChargeSpend
+		dataType: double
+		formatString: $#,0.00
+		lineageTag: 81b56086-e4ac-4238-83c2-c8f2896b385e
+
+	column TotalRechargeSpend
+		dataType: double
+		formatString: $#,0.00
+		lineageTag: 7b6037d5-5479-41e4-853e-ef48ab8f761f
+
+	column ActiveGames
+		dataType: int64
+		lineageTag: 2dec893c-36e9-4135-97b5-ff2069de828e
+
+	column ActiveMachines
+		dataType: int64
+		lineageTag: 883d0439-4053-42b0-834f-a55cadc6486b
+
+	column ReturningCustomerRate
+		dataType: double
+		formatString: 0.00%
+		lineageTag: 6adce0d5-5c90-4f0c-acc6-4d76d32078df
+
+	column RechargeRate
+		dataType: double
+		formatString: 0.00%
+		lineageTag: 2ace87de-30c8-4f2a-b038-7f59b47c96c6
+
+	partition FactLocationPeriodKpi = m
+		mode: import
+		source =
+				let
+				    Source = Parquet.Document(File.Contents(PbiDataPath & "\FactLocationPeriodKpi.parquet"))
+				in
+				    Source
+
+	annotation PBI_ResultType = Table
+

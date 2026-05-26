@@ -1,0 +1,20 @@
+relationship FactKpi_Location
+	fromColumn: FactLocationPeriodKpi.LocationKey
+	toColumn: DimLocation.LocationKey
+
+relationship UpsellA_Location
+	fromColumn: FactUpsellDaily_A.LocationKey
+	toColumn: DimLocation_A.LocationKey
+
+relationship UpsellA_Date
+	fromColumn: FactUpsellDaily_A.DateKey
+	toColumn: DimDate_A.DateKey
+
+relationship UpsellB_Location
+	fromColumn: FactUpsellDaily_B.LocationKey
+	toColumn: DimLocation_B.LocationKey
+
+relationship UpsellB_Date
+	fromColumn: FactUpsellDaily_B.DateKey
+	toColumn: DimDate_B.DateKey
+

@@ -1,0 +1,30 @@
+#@ Linha 1, Coluna 10: Valor de caractere inv†lido para especificaá∆o de convers∆o @#
+214	801013953	2025-01-01 08:22:04.000000	SALE	<NULL>	<NULL>	<NULL>	Kiosk	Offer $50	50.0
+214	731650901	2025-01-01 08:22:34.000000|SALE||||Teller|Package Silver|200.0
+#@ Linha 2, Coluna 11: Valor de caractere inv†lido para especificaá∆o de convers∆o @#
+214	801013953	2025-01-01 08:23:39.000000	PLAY	PowerPlay Midway	2780.0	236183.0	<NULL>	<NULL>	
+214	182713528	2025-01-01 08:24:00.000000|SALE||||Teller|Offer $50|50.0
+#@ Linha 3, Coluna 10: Valor de caractere inv†lido para especificaá∆o de convers∆o @#
+214	355735556	2025-01-01 08:24:10.000000	SALE	<NULL>	<NULL>	<NULL>	Teller	Card $90	90.0
+214	731650901	2025-01-01 08:24:32.000000|PLAY|Carnival Voltage|2177.0|561253.0|||
+#@ Linha 4, Coluna 10: Valor de caractere inv†lido para especificaá∆o de convers∆o @#
+214	801013953	2025-01-01 08:24:34.000000	SALE	<NULL>	<NULL>	<NULL>	Teller	Card $40	40.0
+214	897172159	2025-01-01 08:25:07.000000|SALE||||Kiosk|Offer $25|25.0
+#@ Linha 5, Coluna 11: Valor de caractere inv†lido para especificaá∆o de convers∆o @#
+214	355735556	2025-01-01 08:25:44.000000	PLAY	Velocity Arcade	3056.0	600838.0	<NULL>	<NULL>	
+214	182713528	2025-01-01 08:25:47.000000|PLAY|Carnival Voltage|2177.0|561253.0|||
+#@ Linha 6, Coluna 11: Valor de caractere inv†lido para especificaá∆o de convers∆o @#
+214	801013953	2025-01-01 08:27:04.000000	PLAY	Cosmic Coin Drop	4746.0	370552.0	<NULL>	<NULL>	
+214	731650901	2025-01-01 08:27:13.000000|PLAY|Cosmic Coin Drop|4746.0|262778.0|||
+#@ Linha 7, Coluna 11: Valor de caractere inv†lido para especificaá∆o de convers∆o @#
+214	731650901	2025-01-01 08:28:03.000000	PLAY	Redemption Rush	5890.0	365815.0	<NULL>	<NULL>	
+214	897172159	2025-01-01 08:28:32.000000|PLAY|Cosmic Coin Drop|4746.0|272125.0|||
+#@ Linha 8, Coluna 11: Valor de caractere inv†lido para especificaá∆o de convers∆o @#
+214	731650901	2025-01-01 08:29:39.000000	PLAY	Carnival Voltage	2177.0	100847.0	<NULL>	<NULL>	
+214	182713528	2025-01-01 08:29:40.000000|PLAY|Velocity Arcade|3056.0|715997.0|||
+#@ Linha 9, Coluna 11: Valor de caractere inv†lido para especificaá∆o de convers∆o @#
+214	897172159	2025-01-01 08:29:53.000000	PLAY	Velocity Arcade	3056.0	600838.0	<NULL>	<NULL>	
+214	355735556	2025-01-01 08:30:02.000000|PLAY|Ultimate Prize Lab|2528.0|366466.0|||
+#@ Linha 10, Coluna 11: Valor de caractere inv†lido para especificaá∆o de convers∆o @#
+214	731650901	2025-01-01 08:30:44.000000	PLAY	Cosmic Coin Drop	4746.0	272125.0	<NULL>	<NULL>	
+214	355735556	2025-01-01 08:31:00.000000|PLAY|Cosmic Coin Drop|4746.0|262778.0|||

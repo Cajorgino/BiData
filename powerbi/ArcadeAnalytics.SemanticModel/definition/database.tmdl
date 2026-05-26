@@ -1,0 +1,4 @@
+database ArcadeAnalytics
+	compatibilityLevel: 1600
+
+annotation __PBI_TimeIntelligenceEnabled = 0

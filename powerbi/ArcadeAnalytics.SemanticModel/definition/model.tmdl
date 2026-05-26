@@ -1,0 +1,20 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	discourageImplicitMeasures
+	sourceQueryCulture: en-US
+
+annotation PBI_ProTooling = ["TMDL-Extension","DevMode"]
+
+ref table FactLocationPeriodKpi
+ref table DimLocation
+ref table FactUpsellDaily_A
+ref table DimLocation_A
+ref table DimDate_A
+ref table FactUpsellDaily_B
+ref table DimLocation_B
+ref table DimDate_B
+ref table _Measures_Report1
+ref table _Measures_Report2_A
+ref table _Measures_Report2_B
+

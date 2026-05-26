@@ -1,0 +1,165 @@
+{
+  "version": "1.1.0",
+  "diagrams": [
+    {
+      "ordinal": 0,
+      "scrollPosition": {
+        "x": 0,
+        "y": 0
+      },
+      "nodes": [
+        {
+          "location": {
+            "x": 2550.2119472777049,
+            "y": 260.12257781018292
+          },
+          "nodeIndex": "_Measures_Report1",
+          "nodeLineageTag": "measures-r1",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 2955.474452905019,
+            "y": 260.12257781018292
+          },
+          "nodeIndex": "_Measures_Report2_A",
+          "nodeLineageTag": "measures-r2a",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 3360.7369585323331,
+            "y": 260.12257781018292
+          },
+          "nodeIndex": "_Measures_Report2_B",
+          "nodeLineageTag": "measures-r2b",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 758.89709745565528,
+            "y": 113.50593478031686
+          },
+          "nodeIndex": "DimDate_A",
+          "nodeLineageTag": "dim-date-a",
+          "size": {
+            "height": 224,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1527.3713900116841,
+            "y": 596.24515562036584
+          },
+          "nodeIndex": "DimDate_B",
+          "nodeLineageTag": "dim-date-b",
+          "size": {
+            "height": 224,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 2144.9494416503908,
+            "y": 0
+          },
+          "nodeIndex": "DimLocation",
+          "nodeLineageTag": "dim-location",
+          "size": {
+            "height": 152,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 0,
+            "y": 533.21737899599384
+          },
+          "nodeIndex": "DimLocation_A",
+          "nodeLineageTag": "dim-location-a",
+          "size": {
+            "height": 152,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 787.87997634075737,
+            "y": 347.7163708360182
+          },
+          "nodeIndex": "DimLocation_B",
+          "nodeLineageTag": "dim-location-b",
+          "size": {
+            "height": 152,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 2003.3445737576531,
+            "y": 316.87554520034138
+          },
+          "nodeIndex": "FactLocationPeriodKpi",
+          "nodeLineageTag": "fact-location-period-kpi",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 397.90571207503615,
+            "y": 501.411646855353
+          },
+          "nodeIndex": "FactUpsellDaily_A",
+          "nodeLineageTag": "fact-upsell-a",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1185.7856884157936,
+            "y": 132.33944354532969
+          },
+          "nodeIndex": "FactUpsellDaily_B",
+          "nodeLineageTag": "fact-upsell-b",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        }
+      ],
+      "name": "Todas as tabelas",
+      "zoomValue": 100,
+      "pinKeyFieldsToTop": false,
+      "showExtraHeaderInfo": false,
+      "hideKeyFieldsWhenCollapsed": false,
+      "tablesLocked": false
+    }
+  ],
+  "selectedDiagram": "Todas as tabelas",
+  "defaultDiagram": "Todas as tabelas"
+}

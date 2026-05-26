@@ -1,0 +1,94 @@
+table _Measures_Report1
+	lineageTag: measures-r1
+
+	measure 'Unique Customers' =
+			SUM ( FactLocationPeriodKpi[UniqueCustomers] )
+			formatString: #,0
+		lineageTag: e6883ab9-44ed-4490-bb3e-743ae5eda5b2
+
+	measure 'Total Plays' =
+			SUM ( FactLocationPeriodKpi[TotalPlays] )
+			formatString: #,0
+		lineageTag: c6242c83-7a39-48d8-9057-0e46c2f49d6a
+
+	measure 'Avg Plays per Customer' =
+			DIVIDE (
+			    SUM ( FactLocationPeriodKpi[TotalPlays] ),
+			    SUM ( FactLocationPeriodKpi[CustomersWithPlay] )
+			)
+			formatString: #,0.0
+		lineageTag: 14527672-62aa-4c82-bf66-d41ecde0fec1
+
+	measure 'Total Spend' =
+			SUM ( FactLocationPeriodKpi[TotalSpend] )
+			formatString: $#,0.00
+		lineageTag: f4869de0-e845-4f62-aaf2-8e4ed96a712c
+
+	measure 'Avg Spend per Customer' =
+			DIVIDE (
+			    SUM ( FactLocationPeriodKpi[TotalSpend] ),
+			    SUM ( FactLocationPeriodKpi[CustomersWithSale] )
+			)
+			formatString: $#,0.00
+		lineageTag: 18d400c2-589d-46c6-86d0-69f197c90630
+
+	measure 'Total Initial Charge Spend' =
+			SUM ( FactLocationPeriodKpi[TotalInitialChargeSpend] )
+			formatString: $#,0.00
+		lineageTag: 4961a606-2f80-40e8-8030-30f3bc8523bc
+
+	measure 'Avg Initial Charge per Customer' =
+			DIVIDE (
+			    SUM ( FactLocationPeriodKpi[TotalInitialChargeSpend] ),
+			    SUM ( FactLocationPeriodKpi[CustomersWithInitialInPeriod] )
+			)
+			formatString: $#,0.00
+		lineageTag: 6043ec9d-6388-4516-9172-55e9e65b1c6f
+
+	measure 'Total Recharge Spend' =
+			SUM ( FactLocationPeriodKpi[TotalRechargeSpend] )
+			formatString: $#,0.00
+		lineageTag: c0ba3897-31cb-46b5-aba1-35e7d8a0d659
+
+	measure 'Avg Recharge per Customer' =
+			DIVIDE (
+			    SUM ( FactLocationPeriodKpi[TotalRechargeSpend] ),
+			    SUM ( FactLocationPeriodKpi[CustomersWithRecharge] )
+			)
+			formatString: $#,0.00
+		lineageTag: c29c8d02-cf11-4dd0-83ef-c1af3b193250
+
+	measure 'Avg Recharge per Sale' =
+			DIVIDE (
+			    SUM ( FactLocationPeriodKpi[TotalRechargeSpend] ),
+			    SUM ( FactLocationPeriodKpi[RechargeSaleCount] )
+			)
+			formatString: $#,0.00
+		lineageTag: 42b72bed-4a40-47c0-840f-d420760025e3
+
+	measure 'Recharge Rate' =
+			DIVIDE (
+			    SUM ( FactLocationPeriodKpi[CustomersWithRecharge] ),
+			    SUM ( FactLocationPeriodKpi[CustomersWithSale] )
+			)
+			formatString: 0.00%
+		lineageTag: 0f3584e7-ef76-4107-b4a2-166918186180
+
+	measure 'Returning Customer Rate' =
+			DIVIDE (
+			    SUM ( FactLocationPeriodKpi[ReturningCustomers] ),
+			    SUM ( FactLocationPeriodKpi[UniqueCustomers] )
+			)
+			formatString: 0.00%
+		lineageTag: c9c8bf72-23a0-415b-84c1-af177530a4bd
+
+	measure 'Active Games' = SUM ( FactLocationPeriodKpi[ActiveGames] )
+		lineageTag: 582e41a8-8087-420d-853e-afe6aac807f7
+
+	measure 'Active Machines' = SUM ( FactLocationPeriodKpi[ActiveMachines] )
+		lineageTag: 5a422d2c-d44d-46fe-a2cf-670a2c2e3cb7
+
+	partition _Measures_Report1 = m
+		mode: import
+		source = let Source = #table(type table [x = number], {}) in Source
+

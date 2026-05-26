@@ -1,0 +1,116 @@
+table FactUpsellDaily_A
+	lineageTag: fact-upsell-a
+
+	column LocationKey
+		dataType: int64
+		isHidden
+		lineageTag: 175343aa-8884-433c-b316-09ba7cb8b1f0
+
+	column DateKey
+		dataType: int64
+		isHidden
+		lineageTag: 172fd4c8-4cb1-4bc2-b9bb-3308fbf3de18
+
+	column NonUpsellSpend
+		dataType: double
+		formatString: $#,0.00
+		lineageTag: da1eb997-0bbc-4b44-986d-bfb793932183
+
+	column UpsellSpend
+		dataType: double
+		formatString: $#,0.00
+		lineageTag: 6a86313c-c9fe-4d49-8f50-636426991fa4
+
+	column TotalUplift
+		dataType: double
+		formatString: $#,0.00
+		lineageTag: 38352d15-9098-43da-81ca-b7acaa3f92ef
+
+	column EligibleSaleCount
+		dataType: int64
+		lineageTag: 07d4db17-2fe7-4751-9ab4-28ea356c1b00
+
+	column UpsellChosenSaleCount
+		dataType: int64
+		lineageTag: 33deb341-bf05-47aa-88df-7dba2755333a
+
+	column EligibleTellerSaleCount
+		dataType: int64
+		lineageTag: ced823da-7156-4213-bf96-b3078c24851e
+
+	column UpsellTellerSaleCount
+		dataType: int64
+		lineageTag: 11f8163f-ec04-491d-a3e7-3ee65ec36404
+
+	column EligibleKioskSaleCount
+		dataType: int64
+		lineageTag: 29b98b43-f58f-4666-ae46-5bfc88af61b4
+
+	column UpsellKioskSaleCount
+		dataType: int64
+		lineageTag: 94f72357-a68e-4ea5-8f31-37691e8303b0
+
+	column TellerUplift
+		dataType: double
+		lineageTag: d4c6ed6b-0125-47a7-ac14-76f20501e185
+
+	column KioskUplift
+		dataType: double
+		lineageTag: fdb70249-6bb1-4fc6-b031-67d78da418fd
+
+	column CustomersWithSale
+		dataType: int64
+		lineageTag: 1154a447-79e0-4893-a1b0-fd294ccb0fce
+
+	column CustomersWithUpsell
+		dataType: int64
+		lineageTag: a18c3124-621c-4332-afc9-cd348999520c
+
+	column CustomersNonUpsellOnly
+		dataType: int64
+		lineageTag: 0076c43d-0a89-44ff-b5c2-e1f0e7ab4c1f
+
+	column CustomersUpsell
+		dataType: int64
+		lineageTag: 791fb448-e557-45d7-bc04-684963448be7
+
+	column NonUpsellCustomerSpend
+		dataType: double
+		lineageTag: 9545d08e-f807-4534-bedc-5d1b927734a5
+
+	column UpsellCustomerSpend
+		dataType: double
+		lineageTag: 03f1bbf7-c309-4b2d-ba88-b7ffee29ba36
+
+	column NonUpsellInitialSpend
+		dataType: double
+		lineageTag: 8e33a978-6941-4f73-a068-ba067c5e6b96
+
+	column UpsellInitialSpend
+		dataType: double
+		lineageTag: 67067c59-36e0-4ab0-8abd-e5eccfab7e84
+
+	column NonUpsellRechargeSpend
+		dataType: double
+		lineageTag: 4724e1ac-9e38-4e1f-ab19-91aec27cdf43
+
+	column UpsellRechargeSpend
+		dataType: double
+		lineageTag: 1b2b4496-51ea-4a1e-9542-e1f7313fef70
+
+	column TellerUpsellCustomerCount
+		dataType: int64
+		lineageTag: 9c88af3d-5f3c-4b3d-932d-c850f6746846
+
+	column KioskUpsellCustomerCount
+		dataType: int64
+		lineageTag: 610d8931-2052-46b9-b6af-d0377a050ea5
+
+	partition FactUpsellDaily_A = m
+		mode: import
+		source =
+				let
+				    Source = Parquet.Document(File.Contents(PbiDataPath & "\FactUpsellDaily_A.parquet"))
+				in
+				    Source
+

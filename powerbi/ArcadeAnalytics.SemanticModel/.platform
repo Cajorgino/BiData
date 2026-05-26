@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "ArcadeAnalytics"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "16d77da5-a996-4a7b-8330-d53f427bf4d1"
+  }
+}

@@ -1,0 +1,6 @@
+// Reference DAX — also defined in Semantic Model measure tables.
+// Report 1: use slicers on FactLocationPeriodKpi[PeriodGrain] and FactLocationPeriodKpi[PeriodStartDate]
+
+// Report 2 Island A — bind slicers to DimLocation_A and DimDate_A[CalendarDate] only.
+// Report 2 Island B — bind slicers to DimLocation_B and DimDate_B[CalendarDate] only.
+// Do NOT relate A and B tables to each other.
